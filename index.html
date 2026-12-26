@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Abracatapa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Abracatapa">
+<meta property="og:image" content="https://abracatapa.github.io/img/capa.jpg">
+<link rel="canonical" href="https://abracatapa.github.io/">
+<body style="margin:0;background:#1d1019;color:#fff;font:700 20px sans-serif;padding:40px">
+<p>O Abracatapa mudou de endereço: <a id="ir" style="color:#ffcf4a" href="https://abracatapa.github.io/">abracatapa.github.io</a></p>
+<script>
+// leva junto o maguinho e o que a pessoa ganhou aqui (vai depois do #, que não é enviado a servidor nenhum)
+var d = {}, tem = false; ['maguinho', 'nome', 'pecas', 'cristais'].forEach(function(k){ try { var v = JSON.parse(localStorage.getItem('bx-' + k)); if (v != null){ d[k] = v; tem = true; } } catch(e){} });
+var u = 'https://abracatapa.github.io/' + location.search + (tem ? '#de=' + encodeURIComponent(JSON.stringify(d)) : '');
+document.getElementById('ir').href = u; location.replace(u);
+</script>
